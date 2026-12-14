@@ -2,3 +2,4 @@ src/
 .password
 .staticrypt.json
 node_modules/
+.claude/
